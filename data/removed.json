@@ -1240,5 +1240,29 @@
   "name": "Re-Cherry",
   "removed": "2026-12-16",
   "reason": "not found on GitHub"
+ },
+ {
+  "url": "https://github.com/Veradictus/Thief3-Decomp",
+  "name": "Thief: Deadly Shadows",
+  "removed": "2026-12-18",
+  "reason": "not found on GitHub"
+ },
+ {
+  "url": "https://github.com/Jhuyghue/donburi-recomp",
+  "name": "TwinBee Paradise in Donburi Shima",
+  "removed": "2026-12-18",
+  "reason": "not found on GitHub"
+ },
+ {
+  "url": "https://github.com/ppkkkkk/p3fes-recompiled",
+  "name": "p3fes-recompiled",
+  "removed": "2026-12-18",
+  "reason": "not found on GitHub"
+ },
+ {
+  "url": "https://github.com/scx567888/live-room-watcher",
+  "name": "live-room-watcher",
+  "removed": "2026-12-18",
+  "reason": "not found on GitHub"
  }
 ]
