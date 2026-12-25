@@ -1288,5 +1288,65 @@
   "name": "Animal Crossing (ACGC-Android-Port)",
   "removed": "2026-12-21",
   "reason": "not found on GitHub"
+ },
+ {
+  "url": "https://github.com/gdtiti/kiro2api-rs",
+  "name": "kiro2api-rs",
+  "removed": "2026-12-25",
+  "reason": "not found on GitHub"
+ },
+ {
+  "url": "https://github.com/dspl1236/MMI3G-Toolkit",
+  "name": "MMI3G-Toolkit",
+  "removed": "2026-12-25",
+  "reason": "not found on GitHub"
+ },
+ {
+  "url": "https://github.com/dspl1236/PCM-Forge",
+  "name": "PCM-Forge",
+  "removed": "2026-12-25",
+  "reason": "not found on GitHub"
+ },
+ {
+  "url": "https://github.com/WhiteNightShadow/wx-mp-mcp",
+  "name": "wx-mp-mcp",
+  "removed": "2026-12-25",
+  "reason": "not found on GitHub"
+ },
+ {
+  "url": "https://github.com/bbum/bench",
+  "name": "ow",
+  "removed": "2026-12-25",
+  "reason": "not found on GitHub"
+ },
+ {
+  "url": "https://github.com/Rendszerguru/PakWorkbench",
+  "name": "PakWorkbench (Arma Reforger)",
+  "removed": "2026-12-25",
+  "reason": "not found on GitHub"
+ },
+ {
+  "url": "https://github.com/conhlee/rhf",
+  "name": "Rhythm Heaven Fever",
+  "removed": "2026-12-25",
+  "reason": "not found on GitHub"
+ },
+ {
+  "url": "https://github.com/celsowm/vf3-decomp",
+  "name": "Virtua Fighter 3tb decomp",
+  "removed": "2026-12-25",
+  "reason": "not found on GitHub"
+ },
+ {
+  "url": "https://github.com/mafia2online/m2sdk",
+  "name": "m2sdk (Mafia II)",
+  "removed": "2026-12-25",
+  "reason": "not found on GitHub"
+ },
+ {
+  "url": "https://github.com/sonicfreak1337/SARecomp",
+  "name": "SARecomp",
+  "removed": "2026-12-25",
+  "reason": "not found on GitHub"
  }
 ]
